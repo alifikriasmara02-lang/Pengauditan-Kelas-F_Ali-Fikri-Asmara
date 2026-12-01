@@ -55,8 +55,3 @@ Berisi kompilasi hasil video AI (`Hasil Video Sesi 1, 2, 3, 4`) yang tersimpan d
 * **Folder GitHub:** [Pertemuan 6](https://github.com/alifikriasmara02-lang/Pengauditan-Kelas-F_Ali-Fikri-Asmara/tree/main/Pertemuan%206)
 * **Video AI (Google Drive):** [Tonton Video di Google Drive](https://drive.google.com/file/d/1MTAWYic7xp7JBVZSc1K2dFjt8r-z02O_/view?usp=sharing)
 
----
-
-## Panduan Akses
-* **File HTML / Dokumen:** Jika ingin menjalankan file `.html` secara lokal, unduh file terlebih dahulu lalu buka menggunakan peramban (*browser*).
-* **Tautan Eksternal:** Pastikan koneksi internet aktif dan izin akses Google Drive sudah diatur ke *Anyone with the link* (*Siapa saja yang memiliki link*).
