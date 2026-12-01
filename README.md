@@ -1,4 +1,3 @@
-# Pengauditan-Kelas-F_Ali-Fikri-Asmara
 # Pengauditan – Kelas F
 
 Kumpulan materi dan hasil tugas mata kuliah Pengauditan (Ali Fikri Asmara), disusun per pertemuan.
@@ -9,7 +8,7 @@ Kumpulan materi dan hasil tugas mata kuliah Pengauditan (Ali Fikri Asmara), disu
 | :---: | :--- |
 | [Pertemuan 1](./Pertemuan%201) | File dokumen berupa Word, Excel, dan PDF (Kasus & Kertas Kerja Audit) |
 | [Pertemuan 2](./Pertemuan%202) | File dokumen PDF, Excel, Word, Markdown (Artefak), dan Web App |
-| [Pertemuan 3](./Pertemuan%203) | File HTML (Anatomi, Buku 3D, dan Dashboard Interaktif) |
+| [Pertemuan 3](./Pertemuan%203) | File HTML & Google Sites (Anatomy Interaktif, 3D Book, dan Dashboard Interaktif) |
 | [Pertemuan 4](./Pertemuan%204) | Google AI Studio (Isometrik), Diagram HTML, dan Dokumen Word |
 | [Pertemuan 5](./Pertemuan%205) | Diorama Interaktif PT Graha Elektronika dan file Markdown pendukung |
 | [Pertemuan 6](./Pertemuan%206) | Video AI (Sesi 1, 2, 3, dan 4) |
@@ -26,13 +25,13 @@ Referensi materi Auditing & Assurance Services (`.pdf`), simulasi audit siklus p
 
 * Link akses Web App: https://script.google.com/macros/s/AKfycbw9i5e82ZaFyZaR1L8LWS6FdabXzvPlQsljQ_HjHI0MGDDHrrfVNkPe9Xzdz973yaNFgw/exec
 
-### Pertemuan 3 – File HTML (Anatomi, Buku 3D, dan Dashboard Interaktif)
+### Pertemuan 3 – File HTML & Google Sites (Anatomy Interaktif, 3D Book, dan Dashboard)
 
 * `anatomy 1.html` : anatomi interaktif audit siklus penjualan.
+  * Link akses langsung: https://sites.google.com/view/anatomy-interaktif-ali-fikri/anatomy-interaktif
 * `buku 3D.html` : buku 3D interaktif.
-* `dashboard_interaktif_audit_siklus_penjualan.html` : dashboard interaktif audit siklus penjualan.
-
-Unduh file HTML-nya lalu buka di browser untuk melihat hasilnya.
+  * Link akses langsung: https://sites.google.com/view/book-3d-ali-fikri-asmara/book-3d
+* `dashboard_interaktif_audit_siklus_penjualan.html` : dashboard interaktif audit siklus penjualan (unduh file HTML lalu buka di browser untuk melihat hasilnya).
 
 ### Pertemuan 4 – Google AI Studio: Isometrik & Arsitektur Audit Sampling
 
@@ -40,7 +39,7 @@ Aplikasi dan rancangan visualisasi isometrik serta arsitektur audit sampling.
 
 * Link akses: https://pt-xyz.ai.studio
 * Dokumen pendukung: `Arsitektur Audit Sampling.docx`, `Audit Sampel 3D.docx`, dan `Isometric.docx`.
-* Diagram HTML (`Diagram_Arsitektur_Audit_Sampling_untuk`): unduh lalu buka di browser untuk melihatnya.
+* Diagram HTML (`Diagram_Arsitektur_Audit_Sampling_untuk_Test...`): unduh lalu buka di browser untuk melihatnya.
 
 ### Pertemuan 5 – Diorama Interaktif PT Graha Elektronika
 
