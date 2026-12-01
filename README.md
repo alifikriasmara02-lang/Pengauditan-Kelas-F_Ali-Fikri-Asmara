@@ -51,4 +51,4 @@ Diorama interaktif beserta file skrip/konfigurasi pendukung (`archive`, `film`, 
 
 Kompilasi hasil video AI (`Hasil Video Sesi 1, 2, 3, 4`).
 
-* Link akses Video (Google Drive): https://drive.google.com/file/d/1MTAWYic7xp7JBVZSc1K2dFjt8r-z02O_/view?usp=drive_link
+* Link akses Video (Google Drive): https://drive.google.com/file/d/1MTAWYic7xp7JBVZSc1K2dFjt8r-z02O_/view?usp=sharing
